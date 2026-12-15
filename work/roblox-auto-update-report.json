@@ -1,257 +1,257 @@
 {
-  "updatedAt": "2026-12-15T10:53:17.376Z",
+  "updatedAt": "2026-12-15T20:24:36.398Z",
   "updatedCount": 36,
   "updated": [
     {
       "id": "blox-fruits",
       "name": "Blox Fruits",
-      "playing": 295432,
-      "visits": 66073828562,
+      "playing": 187870,
+      "visits": 66082669115,
       "likeRatio": 92
     },
     {
       "id": "brookhaven-rp",
       "name": "Brookhaven RP",
-      "playing": 241668,
-      "visits": 90422353716,
+      "playing": 375975,
+      "visits": 90435971667,
       "likeRatio": 86
     },
     {
       "id": "doors",
       "name": "Doors",
-      "playing": 6795,
-      "visits": 8097240732,
+      "playing": 11103,
+      "visits": 8097932084,
       "likeRatio": 93
     },
     {
       "id": "dress-to-impress",
       "name": "Dress to Impress",
-      "playing": 42731,
-      "visits": 11498380000,
+      "playing": 83942,
+      "visits": 11501155823,
       "likeRatio": 91
     },
     {
       "id": "adopt-me",
       "name": "Adopt Me!",
-      "playing": 273257,
-      "visits": 45822629784,
+      "playing": 369713,
+      "visits": 45828262225,
       "likeRatio": 86
     },
     {
       "id": "tower-of-hell",
       "name": "Tower of Hell",
-      "playing": 14716,
-      "visits": 29618202046,
+      "playing": 16546,
+      "visits": 29621009868,
       "likeRatio": 74
     },
     {
       "id": "blade-ball",
       "name": "Blade Ball",
-      "playing": 13280,
-      "visits": 6593168044,
+      "playing": 15873,
+      "visits": 6593884211,
       "likeRatio": 93
     },
     {
       "id": "natural-disaster-survival",
       "name": "Natural Disaster Survival",
-      "playing": 5236,
-      "visits": 4589627501,
+      "playing": 8544,
+      "visits": 4590150081,
       "likeRatio": 91
     },
     {
       "id": "pet-simulator-99",
       "name": "Pet Simulator 99",
-      "playing": 56431,
-      "visits": 2804794514,
+      "playing": 63556,
+      "visits": 2805478244,
       "likeRatio": 95
     },
     {
       "id": "evade",
       "name": "Evade",
-      "playing": 43057,
-      "visits": 9626155035,
+      "playing": 30636,
+      "visits": 9628476961,
       "likeRatio": 94
     },
     {
       "id": "theme-park-tycoon-2",
       "name": "Theme Park Tycoon 2",
-      "playing": 1219,
-      "visits": 1633275990,
+      "playing": 1878,
+      "visits": 1633321543,
       "likeRatio": 89
     },
     {
       "id": "bee-swarm-simulator",
       "name": "Bee Swarm Simulator",
-      "playing": 81992,
-      "visits": 4791223162,
+      "playing": 93369,
+      "visits": 4793492640,
       "likeRatio": 96
     },
     {
       "id": "royale-high",
       "name": "Royale High",
-      "playing": 3162,
-      "visits": 10495992683,
+      "playing": 5455,
+      "visits": 10496137421,
       "likeRatio": 86
     },
     {
       "id": "murder-mystery-2",
       "name": "Murder Mystery 2",
-      "playing": 100622,
-      "visits": 32812601965,
+      "playing": 181859,
+      "visits": 32821490332,
       "likeRatio": 91
     },
     {
       "id": "arsenal",
       "name": "Arsenal",
-      "playing": 2656,
-      "visits": 6347681693,
+      "playing": 3670,
+      "visits": 6347924400,
       "likeRatio": 89
     },
     {
       "id": "build-a-boat-for-treasure",
       "name": "Build A Boat For Treasure",
-      "playing": 7788,
-      "visits": 5281108102,
+      "playing": 10722,
+      "visits": 5281440238,
       "likeRatio": 93
     },
     {
       "id": "restaurant-tycoon-2",
       "name": "Restaurant Tycoon 2",
-      "playing": 801,
-      "visits": 1657437350,
+      "playing": 1240,
+      "visits": 1657476069,
       "likeRatio": 93
     },
     {
       "id": "work-at-a-pizza-place",
       "name": "Work at a Pizza Place",
-      "playing": 3121,
-      "visits": 5637233531,
+      "playing": 4730,
+      "visits": 5637424464,
       "likeRatio": 93
     },
     {
       "id": "rainbow-friends",
       "name": "Rainbow Friends",
-      "playing": 2796,
-      "visits": 5202795524,
+      "playing": 4140,
+      "visits": 5203107562,
       "likeRatio": 84
     },
     {
       "id": "catalog-avatar-creator",
       "name": "Catalog Avatar Creator",
-      "playing": 34031,
-      "visits": 8504155470,
+      "playing": 56212,
+      "visits": 8506544823,
       "likeRatio": 94
     },
     {
       "id": "grow-a-garden-2",
       "name": "Grow a Garden 2",
-      "playing": 269,
-      "visits": 1684295016,
+      "playing": 228,
+      "visits": 1684307388,
       "likeRatio": 88
     },
     {
       "id": "speed-keyboard-escape",
       "name": "+1 Speed Keyboard Escape",
-      "playing": 13226,
-      "visits": 6803334078,
+      "playing": 11568,
+      "visits": 6804460048,
       "likeRatio": 97
     },
     {
       "id": "99-nights-in-the-forest",
       "name": "99 Nights in the Forest",
-      "playing": 144063,
-      "visits": 30983897464,
+      "playing": 137449,
+      "visits": 30990697704,
       "likeRatio": 91
     },
     {
       "id": "animal-hospital-anomaly",
       "name": "Animal Hospital (Anomaly)",
-      "playing": 10604,
-      "visits": 2575483913,
+      "playing": 13464,
+      "visits": 2576278679,
       "likeRatio": 93
     },
     {
       "id": "anime-expeditions",
       "name": "Anime Expeditions",
-      "playing": 641,
-      "visits": 821150551,
+      "playing": 563,
+      "visits": 821165839,
       "likeRatio": 96
     },
     {
       "id": "rivals",
       "name": "RIVALS",
-      "playing": 146166,
-      "visits": 19810077402,
+      "playing": 125615,
+      "visits": 19817841210,
       "likeRatio": 94
     },
     {
       "id": "steal-a-brainrot",
       "name": "Steal a Brainrot",
-      "playing": 80086,
-      "visits": 74814141167,
+      "playing": 121712,
+      "visits": 74820150110,
       "likeRatio": 85
     },
     {
       "id": "jujutsu-shenanigans",
       "name": "Jujutsu Shenanigans",
-      "playing": 61732,
-      "visits": 8206128986,
+      "playing": 100699,
+      "visits": 8209842497,
       "likeRatio": 86
     },
     {
       "id": "fish-it",
       "name": "Fish It!",
-      "playing": 78927,
-      "visits": 4869186411,
+      "playing": 80938,
+      "visits": 4869846878,
       "likeRatio": 83
     },
     {
       "id": "violence-district",
       "name": "Violence District",
-      "playing": 35206,
-      "visits": 1826237563,
+      "playing": 27590,
+      "visits": 1827763836,
       "likeRatio": 93
     },
     {
       "id": "strongest-battlegrounds",
       "name": "The Strongest Battlegrounds",
-      "playing": 46355,
-      "visits": 19827693202,
+      "playing": 48197,
+      "visits": 19830495394,
       "likeRatio": 84
     },
     {
       "id": "forsaken",
       "name": "Forsaken",
-      "playing": 37341,
-      "visits": 6051434459,
+      "playing": 47700,
+      "visits": 6052942822,
       "likeRatio": 84
     },
     {
       "id": "fisch",
       "name": "Fisch",
-      "playing": 118061,
-      "visits": 5278924789,
+      "playing": 116489,
+      "visits": 5281745967,
       "likeRatio": 91
     },
     {
       "id": "kick-a-lucky-block",
       "name": "Kick a Lucky Block",
-      "playing": 6888,
-      "visits": 2004385479,
+      "playing": 4522,
+      "visits": 2004766612,
       "likeRatio": 95
     },
     {
       "id": "survive-zombie-arena",
       "name": "Survive Zombie Arena",
-      "playing": 3513,
-      "visits": 777341987,
+      "playing": 1832,
+      "visits": 777490518,
       "likeRatio": 95
     },
     {
       "id": "lifetogether-rp",
       "name": "LifeTogether RP",
-      "playing": 16164,
-      "visits": 4208731396,
+      "playing": 25542,
+      "visits": 4209610258,
       "likeRatio": 90
     }
   ]
